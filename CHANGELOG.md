@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.6](https://github.com/DevHatRo/pgbackup/compare/v0.0.5...v0.0.6) (2026-12-31)
+
+
+### CI/CD
+
+* bump golangci/golangci-lint-action ([#6](https://github.com/DevHatRo/pgbackup/issues/6)) ([0f7756e](https://github.com/DevHatRo/pgbackup/commit/0f7756ece17f5a5012050b24d0dcf1e6776edd7b))
+
 ## [0.0.5](https://github.com/DevHatRo/pgbackup/compare/v0.0.4...v0.0.5) (2026-12-31)
 
 
